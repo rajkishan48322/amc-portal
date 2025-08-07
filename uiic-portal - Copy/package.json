@@ -1,0 +1,26 @@
+{
+  "name": "uiic-portal",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "6.22.2",
+    "@chakra-ui/react": "2.8.2",
+    "@emotion/react": "11.11.1",
+    "@emotion/styled": "11.11.0",
+    "framer-motion": "10.12.16"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.6.0",
+    "typescript": "5.2.2",
+    "vite": "4.5.0"
+  }
+}
